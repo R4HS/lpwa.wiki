@@ -24,7 +24,9 @@
 	http://monoist.atmarkit.co.jp/mn/articles/1705/16/news035.html
   * NECら、LPガス配送業務をLPWAとAIで効率化　　：日本経済新聞
 	http://www.nikkei.com/article/DGXMZO16459010W7A510C1000000/
-
+* 2017/05/15
+  * 再配達の課題もIoT技術で解決、村田製作所がデモ - EE Times Japan
+	http://eetimes.jp/ee/articles/1705/15/news038.html
 * 2017/05/11
   * ソニーのLPWAはテレビチューナー技術がベース、富士山から奈良まで通信が届く - MONOist（モノイスト）
 	http://monoist.atmarkit.co.jp/mn/articles/1705/11/news036.html
