@@ -2,6 +2,8 @@
 
 ## Standards and related documents
 
+- https://www.lora-alliance.org/
+
 ## News
 
 ## Services
