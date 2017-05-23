@@ -2,7 +2,7 @@
 
 ## Standards and related documents
 
-- <a href="https://www.lora-alliance.org/" target="_blank">LoRa Alliance</a>
+- [LoRa Alliance](https://www.lora-alliance.org/")
 
 ## News
 * 2017/05/23
