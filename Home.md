@@ -13,6 +13,9 @@
 * 2017/05/22
   * ソニーが送信距離100Kmの新技術でIoT向けLPWAに電撃参入、十勝平野の全域をカバー、クルマの高速走行でも利用可 | ロボスタ - ロボット情報WEBマガジン
 	https://robotstart.info/2017/05/22/sony-lpwa.html
+* 2017/05/21
+  * MENAFN.COM
+	http://menafn.com/1095497456/u-blox-Introduces-Ultra-Small-RPMA-Module-for-the-Machine-Network%E2%84%A2
 * 2017/05/18
   * SIGFOX 導入協業：LPWA対応のIoTユニットを開発、SIGFOXとAIでLPガス検針と配送を効率化 - TechFactory
 	http://techfactory.itmedia.co.jp/tf/articles/1705/18/news005.html
