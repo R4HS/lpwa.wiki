@@ -27,9 +27,16 @@
 	http://monoist.atmarkit.co.jp/mn/articles/1705/11/news036.html
   * ASCII.jp：富士山から奈良の山まで274km届くソニーのLPWAに興奮
 	http://ascii.jp/elem/000/001/481/1481703/
+* 2017/05/09
+  * ソニーが独自LPWA、ソフトバンクのIoTが準備段階に、危険なIoT機器の検出ソフト - WirelessWire News（ワイヤレスワイヤーニュース）
+	https://wirelesswire.jp/2017/05/59731/
 * 2017/05/01
   * ソニー、100km以上無線通信できるLPWAを開発 - EE Times Japan
 	http://eetimes.jp/ee/articles/1705/01/news018.html
+
+* 2017/04/28
+  * 第4のLPWA規格「IEEE 802.11ah」こと「Wi-Fi HaLow」は起動するか (1/2) - MONOist（モノイスト）
+	http://monoist.atmarkit.co.jp/mn/articles/1704/28/news023.html
 
 ## Experiments
 
