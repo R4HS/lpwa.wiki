@@ -38,7 +38,17 @@
   * 第4のLPWA規格「IEEE 802.11ah」こと「Wi-Fi HaLow」は起動するか (1/2) - MONOist（モノイスト）
 	http://monoist.atmarkit.co.jp/mn/articles/1704/28/news023.html
 
+* 2017/04/26
+  * 動き出す次世代5G通信とIoT(2)　LPWAの特徴とメリット/ソフトバンクに聞く 藤枝市の実証実験とスマートシティ構想 | ロボスタ - ロボット情報WEBマガジン
+	https://robotstart.info/2017/04/26/iot-rola-02.html
+* 2017/04/25
+  * 動き出す次世代5G通信とIoT(1) ソフトバンクと藤枝市でLPWAを使ったスマートシティ実証実験を発表、参加するサービス事業者を公募 | ロボスタ - ロボット情報WEBマガジン
+	https://robotstart.info/2017/04/25/iot-rola-01.html
 ## Experiments
+
+* ソフトバンク＋藤枝市
+  * IoT(LPWA)プラットフォームを活用した実証実験（一般公募型）／藤枝市ホームページ
+	http://www.city.fujieda.shizuoka.jp/boshu/1491960392360.html
 
 ## Services
 
