@@ -16,6 +16,9 @@
 * 2017/05/18
   * SIGFOX 導入協業：LPWA対応のIoTユニットを開発、SIGFOXとAIでLPガス検針と配送を効率化 - TechFactory
 	http://techfactory.itmedia.co.jp/tf/articles/1705/18/news005.html
+* 2017/05/17
+  * 業界初、エネルギーハーベスティングによるIoT技術を活用したスマート農業｜新電力ネット
+	http://pps-net.org/column/35503
 * 2017/05/16
   * 2017年はLPWA開花の年に - MONOist（モノイスト）
 	http://monoist.atmarkit.co.jp/mn/articles/1705/16/news035.html
