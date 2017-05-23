@@ -1,12 +1,13 @@
 # Welcome to the LPWA wiki!
 
-***
-- Standards and related documents
+## Standards and related documents
 
-- News
+## News
 
-- Services
+## Services
 
-- Products
--- Gateway
--- Device
+## Products
+
+### Gateway
+
+### Device
